@@ -1,0 +1,17 @@
+work/*
+!work/mpi1/
+!work/mpi2/
+!work/mpi3/
+!work/mpi4/
+work/mpi*/*
+!work/mpi*/extra_functions.json
+!work/mpi*/text_hooks.json
+!work/mpi*/skip_hooks.json
+!work/mpi*/native_hooks.json
+out/
+game/
+*.apk
+*.idsig
+*.i64
+*.zip
+__pycache__/
